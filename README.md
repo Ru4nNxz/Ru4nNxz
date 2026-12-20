@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+PROFILE!;Ru4nNxz+%7C+DEVELOPER">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=6930C3&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+PROFILE!...">
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 <!-- ================= ABOUT DASHBOARD ================= -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=MY+PROFILE";>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=6930C3&center=true&vCenter=true&width=600&lines=MY+PROFILE";>
 </p>
 
 <table width="100%">
@@ -50,39 +50,31 @@
 <br>
 
 <!-- ================= TECH STACK ================= -->
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=36BCF7&center=true&vCenter=true&width=300&lines=STACK";>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=6930C3&center=true&vCenter=true&width=300&lines=STACK";>
 </p>
 
-<table align="center" width="100%" style="margin-top: -70px;">
+<table align="center" width="100%">
   <tr>
-    <td align="center" width="100%">
+    <td align="center">
       <h3>⚙️ BACKEND</h3>
       <img src="https://skillicons.dev/icons?i=cs,dotnet,python,c&theme=dark">
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="100%">
+    <td align="center">
       <h3>🌐 FRONTEND</h3>
       <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark">
     </td>
-  </tr>
-  <br>
-  <tr>
-    <td align="center" width="100%">
+    <td align="center">
       <h3>🗄️ DATABASE & TOOLS</h3>
       <img src="https://skillicons.dev/icons?i=postgres,git,postman&theme=dark">
     </td>
   </tr>
-  <br>
 </table>
-
 <br>
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=36BCF7&center=true&vCenter=true&width=800&lines=CONTACT";>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=6930C3&center=true&vCenter=true&width=800&lines=CONTACT";>
 </p>
 <br>
 <p align="center">
@@ -91,7 +83,9 @@
   <a href="https://www.instagram.com/ruanpablosantosz"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=10172B" alt="Instagram"></a>
   <a href="https://discord.com/users/1463362572060197000"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=10172B" alt="Discord"></a>
 </p>
-
+<br>
 <p align="center">
-  <sub>▓ BUILD • LEARN • IMPROVE ▓</sub>
+  <img src="https://img.shields.io/badge/BUILD-071E26?style=flat-square&labelColor=071E26">
+  <img src="https://img.shields.io/badge/LEARN-555555?style=flat-square&labelColor=#555555">
+  <img src="https://img.shields.io/badge/REFACTOR-16001E?style=flat-square&labelColor=16001E">
 </p>
