@@ -1,40 +1,97 @@
-<h1>Welcome! 👋</h1>
+
+<!-- ================= HEADER ================= -->
+
+<p align="center">
+  <img src="./assets/banner.gif" width="100%" height="310" alt="Pixel art banner">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+PROFILE!;Ru4nNxz+%7C+DEVELOPER">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-LEARNING-36BCF7?style=for-the-badge&labelColor=10172B">
+  <img src="https://img.shields.io/badge/FOCUS-BACKEND-8A2BE2?style=for-the-badge&labelColor=10172B">
+  <img src="https://img.shields.io/badge/LEVEL-DEVELOPING-36BCF7?style=for-the-badge&labelColor=10172B">
+</p>
+
+<br>
+
+<!-- ================= ABOUT DASHBOARD ================= -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=MY+PROFILE";>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="60%" valign="top">
+      <h3>👾 ABOUT ME</h3>
+      <p>
+        Estudante de Sistemas de Informação, interessado em
+        desenvolvimento de software e na construção de soluções
+        através da programação.
+      </p>
+      <p>
+        Atualmente aprofundando meus conhecimentos em C#,
+        ASP.NET Core, APIs REST, bancos de dados e tecnologias
+        frontend.
+      </p>
+    </td>
+    <td width="40%" valign="top">
+      <h3>⚡ CURRENT STATUS</h3>
+      <p><b>CLASS:</b> Developer in progress</p>
+      <p><b>MAIN:</b> C# / .NET</p>
+      <p><b>FOCUS:</b> Backend</p>
+      <p><b>GOAL:</b> Full Stack</p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<!-- ================= TECH STACK ================= -->
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=36BCF7&center=true&vCenter=true&width=300&lines=STACK";>
+</p>
+
+<table width="100%" style="margin-top: -60px;">
+  <tr>
+    <td align="center">
+      <h3>⚙️ BACKEND</h3>
+      <img src="https://skillicons.dev/icons?i=cs,dotnet,python,c&theme=dark">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>🌐 FRONTEND</h3>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark">
+    </td>
+  </tr>
+  <br>
+  <tr>
+    <td align="center">
+      <h3>🗄️ DATABASE & TOOLS</h3>
+      <img src="https://skillicons.dev/icons?i=postgres,git,postman&theme=dark">
+    </td>
+  </tr>
+  <br>
+</table>
+
+<br>
 
 
-<p></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=36BCF7&center=true&vCenter=true&width=800&lines=CONTACT";>
+</p>
+<br>
+<p align="center">
+  <a href="mailto:ruanpablosantosferreiraX@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=10172B" alt="Gmail"></a>
+  <a href="https://www.linkedin.com/in/ruanpablosz"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&labelColor=10172B&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzc0LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnoiLz48L3N2Zz4=" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/ruanpablosantosz"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=10172B" alt="Instagram"></a>
+  <a href="https://discord.com/users/1463362572060197000"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=10172B" alt="Discord"></a>
+</p>
 
-<p>Estudante de Sistemas de Informação, com interesse em desenvolvimento de software e objetivo de me tornar desenvolvedor Full Stack. Atualmente, estou aprofundando meus conhecimentos em C#, ASP.NET Core, desenvolvimento de APIs REST, bancos de dados e tecnologias frontend. Busco evoluir constantemente por meio de estudos e projetos práticos, desenvolvendo habilidades para atuar tanto no backend quanto no frontend.</p>
-
-<h2>📌<i>Stack</i></h2>
-
-
-<div style="display: inline_block">
-  <img align="center" alt="C#" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt=".NET" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg">
-  <img align="center" alt="Ru4nNxz-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Ru4nNxz-c" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
-  <img align="center" alt="Ru4nNxz" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Ru4nNxz-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Ru4nNxz-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Ru4nNxz-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="PostgreSQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="Ru4nNxz-postman" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg">
-  <img align="center" alt="Ru4nNxz-git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-</div>
-
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
-
-<div>
-
-<h2>📌<i>Contact</i></h2>
-
-<a href="mailto:ruanpablosantosferreiraX@gmail.com"><img src="https://img.shields.io/badge/Gmail-2b2b2b?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/ruanpablosantosz"><img src="https://img.shields.io/badge/Instagram-ff0059?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/ruanpablosz"><img src="https://img.shields.io/badge/LinkedIn-004ec2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://discord.com/users/1463362572060197000"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-
-</div>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
-
-  
-
+<p align="center">
+  <sub>▓ BUILD • LEARN • IMPROVE ▓</sub>
+</p>
