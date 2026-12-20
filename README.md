@@ -55,22 +55,22 @@
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=36BCF7&center=true&vCenter=true&width=300&lines=STACK";>
 </p>
 
-<table align="center" width="100%" style="margin-top: -60px;">
+<table align="center" width="100%" style="margin-top: -70px;">
   <tr>
-    <td align="center">
+    <td align="center" width="100%">
       <h3>⚙️ BACKEND</h3>
       <img src="https://skillicons.dev/icons?i=cs,dotnet,python,c&theme=dark">
     </td>
   </tr>
   <tr>
-    <td align="center">
+    <td align="center" width="100%">
       <h3>🌐 FRONTEND</h3>
       <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark">
     </td>
   </tr>
   <br>
   <tr>
-    <td align="center">
+    <td align="center" width="100%">
       <h3>🗄️ DATABASE & TOOLS</h3>
       <img src="https://skillicons.dev/icons?i=postgres,git,postman&theme=dark">
     </td>
