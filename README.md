@@ -55,7 +55,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=36BCF7&center=true&vCenter=true&width=300&lines=STACK";>
 </p>
 
-<table width="100%" style="margin-top: -60px;">
+<table align="center" width="100%" style="margin-top: -60px;">
   <tr>
     <td align="center">
       <h3>⚙️ BACKEND</h3>
