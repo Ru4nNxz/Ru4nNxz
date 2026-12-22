@@ -1,4 +1,3 @@
-
 <!-- ================= HEADER ================= -->
 
 <p align="center">
@@ -66,7 +65,8 @@
     </td>
     <td align="center">
       <h3>🗄️ DATABASE & TOOLS</h3>
-      <img src="https://skillicons.dev/icons?i=postgres,git,postman&theme=dark">
+      <img src="https://skillicons.dev/icons?i=git,postman&theme=dark">
+      <img src="https://skills.syvixor.com/api/icons?i=sqlserver" alt="SQL Server" title="SQL Server" width="48" height="48">
     </td>
   </tr>
 </table>
