@@ -1,7 +1,7 @@
 <!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img src="./assets/banner.gif" width="100%" height="310" alt="Pixel art banner">
+  <img src="./assets/banner2.gif" width="110%" height="310" alt="Pixel art banner">
 </p>
 
 <p align="center">
