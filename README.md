@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=6930C3&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+PROFILE!...">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=40E0D0&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+PROFILE!...">
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 <!-- ================= ABOUT DASHBOARD ================= -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=6930C3&center=true&vCenter=true&width=600&lines=MY+PROFILE";>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=40E0D0&center=true&vCenter=true&width=600&lines=MY+PROFILE";>
 </p>
 
 <table width="100%">
@@ -50,7 +50,7 @@
 
 <!-- ================= TECH STACK ================= -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=6930C3&center=true&vCenter=true&width=300&lines=STACK";>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=40E0D0&center=true&vCenter=true&width=300&lines=STACK";>
 </p>
 
 <table align="center" width="100%">
@@ -74,7 +74,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=6930C3&center=true&vCenter=true&width=800&lines=CONTACT";>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=21&pause=1500&color=40E0D0&center=true&vCenter=true&width=800&lines=CONTACT";>
 </p>
 <br>
 <p align="center">
